@@ -12,6 +12,15 @@
     "prepare": "husky",
     "lint": "ng lint"
   },
+  "lint-staged": {
+    "*.{html,js,ts}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,json,md,scss}": [
+      "prettier --write"
+    ]
+  },
   "private": true,
   "packageManager": "pnpm@10.29.3",
   "dependencies": {
@@ -38,6 +47,7 @@
     "angular-eslint": "21.4.0",
     "eslint": "^10.4.1",
     "jsdom": "^29.1.1",
+    "lint-staged": "^17.0.7",
     "prettier": "^3.8.1",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.60.1",
