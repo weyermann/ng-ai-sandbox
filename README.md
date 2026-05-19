@@ -114,3 +114,26 @@ Since we're lazy, we can of course use `codex` or other tools to fix these issue
 Find our [Angular Coding Style Guide](https://github.com/L-X-T/ng-ai-setup/blob/main/style-guide/style-guide.md) in the `style-guide` folder.
 
 It contains general guidelines for writing clean and maintainable code in Angular projects, as well as specific style guides for different file types such as Git commits, HTML templates, NPM packages, SCSS styling files, and TypeScript files.
+
+## AI Skills
+
+We have also created a bunch of AI skills by Matt Pocock, the creator of the [Skills for Real Engineers repository](https://github.com/mattpocock/skills).
+
+### AnalogJS skills
+
+We vendor the AnalogJS skills from [analogjs/skills](https://github.com/analogjs/skills) (MIT, © AnalogJS):
+
+- `angular-component` — guidance for creating new Angular components with the CLI.
+- `angular-signals` — guidance for using Angular Signals effectively in your code.
+- `angular-forms` — guidance for creating Angular Signal forms effectively in your code.
+- `angular-routing` — guidance for creating new Angular routes with the CLI.
+- `angular-testing` — guidance for writing and running Angular tests with the CLI.
+
+### Angular-specific skills
+
+In addition, we vendor the official Angular skills from [angular/skills](https://github.com/angular/skills) (MIT, © Google LLC):
+
+- `angular-developer` — umbrella skill that detects the Angular version, applies this workspace's style guide, enforces modern best practices (signals, standalone, `inject()`), and runs `ng build` after code generation to catch errors.
+- `angular-new-app` — guidance for scaffolding a new Angular app with the CLI.
+
+These pair well with the topic-focused skills already in `skills/` (`angular-component`, `angular-signals`, `angular-forms`, `angular-routing`, `angular-testing`) and with the generic refactoring skill `improve-codebase-architecture`.
